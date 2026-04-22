@@ -62,11 +62,3 @@ policies.py    — all algorithms + run_multi_seed
 plot.py        — all plot functions
 main.py        — entry point, experiment runners
 ```
-
-## Report and slides
-
-LaTeX source: `report.tex`, `slides.tex`.
-Compile with:
-```bash
-pdflatex report.tex && pdflatex report.tex
-```
